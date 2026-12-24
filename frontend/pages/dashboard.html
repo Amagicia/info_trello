@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Workspace | OpenTrello</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="dashboard-page">
+
+    <header class="dashboard-header">
+
+        <a class="brand" href="../index.html">
+            <span class="brand-mark">O</span>
+            OpenTrello
+        </a>
+
+        <div class="user-area">
+
+            <span id="user-name">
+                Loading...
+            </span>
+
+            <button
+                id="logout-button"
+                class="button button-ghost"
+            >
+                Log out
+            </button>
+
+        </div>
+
+    </header>
+
+    <main class="dashboard-main">
+
+        <div class="dashboard-heading">
+
+            <div>
+
+                <span class="eyebrow">
+                    Your workspace
+                </span>
+
+                <h1>Good work starts here.</h1>
+
+                <p class="auth-subtitle">
+                    Create a board and bring your next project to life.
+                </p>
+
+            </div>
+
+            <button
+                id="open-board-modal"
+                class="button button-primary"
+            >
+                ＋ Create board
+            </button>
+
+        </div>
+
+        <section class="board-section">
+
+            <div class="board-section-heading">
+
+                <h2>Your boards</h2>
+
+                <span id="board-count" class="count-pill">
+                    0 boards
+                </span>
+
+            </div>
+
+            <div id="board-list" class="board-grid"></div>
+
+            <p id="empty-state" class="empty-state">
+                No boards yet. Create your first board to get started.
+            </p>
+
+        </section>
+
+    </main>
+
+    <dialog id="board-dialog" class="board-dialog">
+
+        <form id="board-form" class="auth-form">
+
+            <div class="dialog-heading">
+
+                <div>
+
+                    <span class="eyebrow">
+                        New workspace board
+                    </span>
+
+                    <h2>Create a board</h2>
+
+                </div>
+
+                <button
+                    type="button"
+                    id="close-board-modal"
+                    class="icon-button"
+                    aria-label="Close"
+                >
+                    ×
+                </button>
+
+            </div>
+
+            <label for="board-name">
+                Board name
+            </label>
+
+            <input
+                id="board-name"
+                name="name"
+                maxlength="120"
+                placeholder="e.g. Website redesign"
+                required
+            >
+
+            <label for="board-description">
+                Description
+                <span class="optional">(optional)</span>
+            </label>
+
+            <textarea
+                id="board-description"
+                name="description"
+                rows="3"
+                placeholder="What is this board for?"
+            ></textarea>
+
+            <p
+                id="board-error"
+                class="form-error"
+                role="alert"
+            ></p>
+
+            <button
+                class="button button-primary button-full"
+                type="submit"
+            >
+                Create board
+            </button>
+
+        </form>
+
+    </dialog>
+
+    <script type="module" src="../js/dashboard.js"></script>
+
+</body>
+</html>

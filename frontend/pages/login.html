@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Log in | OpenTrello</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="auth-page">
+
+    <a class="brand auth-brand" href="../index.html">
+        <span class="brand-mark">O</span>
+        OpenTrello
+    </a>
+
+    <main class="auth-card">
+
+        <a class="back-link" href="../index.html">
+            ← Back to home
+        </a>
+
+        <span class="eyebrow">Welcome back</span>
+
+        <h1>Log in to OpenTrello</h1>
+
+        <p class="auth-subtitle">
+            Pick up where your team left off.
+        </p>
+
+        <form id="login-form" class="auth-form">
+
+            <label for="email">
+                Email address
+            </label>
+
+            <input
+                id="email"
+                name="email"
+                type="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+            >
+
+            <label for="password">
+                Password
+            </label>
+
+            <input
+                id="password"
+                name="password"
+                type="password"
+                placeholder="Enter your password"
+                autocomplete="current-password"
+                required
+            >
+
+            <p
+                class="form-error"
+                id="form-error"
+                role="alert"
+            ></p>
+
+            <button
+                class="button button-primary button-full"
+                type="submit"
+            >
+                Log in
+            </button>
+
+        </form>
+
+        <p class="auth-switch">
+            New to OpenTrello?
+            <a href="./signup.html">Create an account</a>
+        </p>
+
+    </main>
+
+    <script type="module" src="../js/auth.js"></script>
+
+</body>
+</html>

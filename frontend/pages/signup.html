@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Create account | OpenTrello</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="auth-page">
+
+    <a class="brand auth-brand" href="../index.html">
+        <span class="brand-mark">O</span>
+        OpenTrello
+    </a>
+
+    <main class="auth-card">
+
+        <a class="back-link" href="../index.html">
+            ← Back to home
+        </a>
+
+        <span class="eyebrow">Get started</span>
+
+        <h1>Create your account</h1>
+
+        <p class="auth-subtitle">
+            A little organization goes a long way.
+        </p>
+
+        <form id="signup-form" class="auth-form">
+
+            <label for="name">
+                Full name
+            </label>
+
+            <input
+                id="name"
+                name="name"
+                type="text"
+                placeholder="Your name"
+                autocomplete="name"
+                minlength="2"
+                required
+            >
+
+            <label for="email">
+                Email address
+            </label>
+
+            <input
+                id="email"
+                name="email"
+                type="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+            >
+
+            <label for="password">
+                Password
+            </label>
+
+            <input
+                id="password"
+                name="password"
+                type="password"
+                placeholder="At least 8 characters"
+                autocomplete="new-password"
+                minlength="8"
+                required
+            >
+
+            <p
+                class="form-error"
+                id="form-error"
+                role="alert"
+            ></p>
+
+            <button
+                class="button button-primary button-full"
+                type="submit"
+            >
+                Create account
+            </button>
+
+        </form>
+
+        <p class="auth-switch">
+            Already have an account?
+            <a href="./login.html">Log in</a>
+        </p>
+
+    </main>
+
+    <script type="module" src="../js/auth.js"></script>
+
+</body>
+</html>
